@@ -1,0 +1,23 @@
+[
+  {
+    "id": "8b57f483-fdf3-4565-b033-dbe962360c2c",
+    "sport": "Badminton",
+    "slot": "8 AM - 9 AM",
+    "name": "Deepak",
+    "phoneNumber": "9893018433"
+  },
+  {
+    "id": "95944477-b02b-45af-a372-89a5d6768baa",
+    "sport": "Cricket",
+    "slot": "7 AM - 8 AM",
+    "name": "Deepak",
+    "phoneNumber": "9893018433"
+  },
+  {
+    "id": "f89022bb-e01d-4f86-8e1f-5e60864f1c5e",
+    "sport": "Badminton",
+    "slot": "9 AM - 10 AM",
+    "name": "Deepak",
+    "phoneNumber": "9893018433"
+  }
+]
